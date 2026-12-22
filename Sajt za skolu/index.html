@@ -1,0 +1,104 @@
+
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gledaj Filmove</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header id="Pocetna">
+        <h1>Film<span>S++</span></h1>
+
+        <nav>
+            <a href="#Pocetna">Pocetna</a>
+            <a href="#filmovi">Filmovi</a>
+            <a href="#Onama">O nama</a>
+            <a href="#Kontakt">Kontakt</a>
+        </nav>
+
+        <input type="text" id="Search" placeholder="Trazi">
+    </header>
+
+    <section class="hero">
+        <h2>Dobrodosli na nas sajt</h2>
+        <h2>za strimovanje filmova</h2>
+        <a href="#filmovi" class="btn">Pogledaj Filmove</a>
+    </section>
+
+    <main id="filmovi">
+        <h2>Naši filmovi</h2>
+
+        <div class="movies" id="movieList">
+
+            <div class="movie">
+                <img src="/img/interstelar.png">
+                <h3>Interstellar</h3>
+                <p>Sci-Fi | 2014</p>
+                <button>Gledaj</button>
+            </div>
+
+            <div class="movie">
+                <img src="/img/Inception.png">
+                <h3>Inception</h3>
+                <p>Akcija | 2010</p>
+                <button>Gledaj</button>
+            </div>
+
+            <div class="movie">
+                <img src="/img/Avatar.png">
+                <h3>Avatar</h3>
+                <p>Avantura | 2009</p>
+                <button>Gledaj</button>
+            </div>
+
+            <div class="movie">
+                <img src="/img/Joker.png">
+                <h3>Joker</h3>
+                <p>Drama | 2019</p>
+                <button>Gledaj</button>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- O NAMA -->
+    <section class="onama" id="Onama">
+        <h2>O nama</h2>
+        <p>
+            Dobrodosli na FilmS++! 
+            Naš sajt je napravljen za sve ljubitelje filmova.
+            Kod nas možete pronaći različite filmove,
+            od akcije i avanture do naučne fantastike i drame.
+            Naš cilj je da vam omogućimo jednostavno
+            pronalaženje omiljenih filmova.
+        </p>
+    </section>
+
+    <!-- KONTAKT -->
+    <section class="kontakt" id="Kontakt">
+        <h2>Kontaktirajte nas</h2>
+
+        <form id="kontaktForma">
+            <input type="text" id="ime" placeholder="Vaše ime" required>
+
+            <input type="email" id="email" placeholder="Vaš email" required>
+
+            <textarea id="poruka" placeholder="Vaša poruka" required></textarea>
+
+            <button type="submit">Pošalji</button>
+        </form>
+
+        <p id="rezultat"></p>
+    </section>
+
+    <footer>
+        © 2026 FilmStream | Sva prava zadržana
+    </footer>
+
+    <script src="scripts.js"></script>
+
+</body>
+</html>
